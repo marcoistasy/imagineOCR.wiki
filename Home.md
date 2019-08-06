@@ -1,1 +1,2 @@
-Welcome to the imagine-ocr wiki!
+# imagineOCR.wiki
+![Logo](https://github.com/marcoistasy/imagineOCR/blob/master/Banner.png)
